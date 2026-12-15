@@ -1,0 +1,49 @@
+code,title,credit_hours,semester
+BBA-111,Introduction to Business,3,1
+GEN-104,Functional English,3,1
+GEN-112,Islamic Studies,2,1
+GEN-222,Business Mathematics,3,1
+GEN-223,IT in Business: Theory & Practice,3,1
+GEN-120,Introduction to Liberal Arts,3,1
+GEN-130,Business Statistics,3,2
+GEN-180,Expository Writing,3,2
+GEN-132,Pakistan Studies,2,2
+GEN-111,Ideology and Constitution of Pakistan,2,2
+GEN-127,Fehm ul Quran I,1,2
+BBA-113,Principles of Management,3,2
+BBA-109,Introduction to Accounting,3,2
+BBA-203,Principles of Marketing,3,3
+BBA-217,Business Finance,3,3
+BBA-213,Business Communication,3,3
+BIA-212,Fundamentals of Programming,3,3
+GEN-204,Civics and Citizenship,3,3
+GEN-125,Community Engagement,1,3
+GEN-221,Fehm ul Quran II,1,3
+BBA-110,Financial Statement Analysis and Reporting,3,4
+BIA-209,Database Systems,3,4
+BIA-210,Statistical Computing for Analytics,3,4
+BIA-215,Data Structures and Algorithm,3,4
+GEN-304,Entrepreneurship & Business Development,3,4
+ENV-CLUSTER,Course from BNU's Environmental Science cluster (code GEN-XXX on site),3,4
+BBA-404,Business and Professional Ethics,3,5
+CMA-TBC,"Cost and Management Accounting (site lists code BBA-213, a duplicate)",3,5
+BIA-312,Machine Learning for Business Analytics,3,5
+BIA-314,Business Intelligence,3,5
+BBA-321,Management Information System,3,5
+BBA-214,Organizational Behavior,3,5
+BBA-316,Business Research Methods,3,6
+BBA-322,Artificial Intelligence for Business,3,6
+BIA-313,Data Mining and Visualization,3,6
+BBA-318,Digital Marketing,3,6
+IDC-1,Interdisciplinary Course 1 (IDC1),3,6
+INTERN,Mandatory Internship,3,Summer
+BIA-412,Project Management,3,7
+BIA-411,Business Forecasting,3,7
+BBA-425,Business Analytics,3,7
+ECON-IDC2,Principles of Economics (code GEN-XXX on site),3,7
+IDC-3,Interdisciplinary Course 3 (IDC3),3,7
+BIA-413,Final Year Project,3,8
+BIA-408,Deep Learning for Business Analytics,3,8
+BBA-208,Human Resource Management,3,8
+IDC-4,Interdisciplinary Course 4 (IDC4),3,8
+PSY-DLA,One course from Psychology/DLA,3,8
