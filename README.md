@@ -11,4 +11,4 @@ Hadi Burhan, Sara Ahmed, Syed Hassan Bukhari, Rana Faheem
 
 Planned features
 
-Data source (the BNU BS BIA programme page)
+Data source (BNU BS BIA programme page)
